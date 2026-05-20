@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #030816;
+  --color-brand-light: #F0EBD8;
+  --color-brand-accent: #18263B;
+  --color-brand-bg: #1D2D44;
+
+  --font-satoshi: "Satoshi", sans-serif;
+  --font-subjectivity: "Subjectivity", sans-serif;
+
+  --text-h1: 48px;
+  --text-h2: 32px;
+  --text-body: 16px;
+  --text-body--line-height: 24px;
+}
